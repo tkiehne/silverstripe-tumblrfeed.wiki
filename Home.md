@@ -1,6 +1,7 @@
 Things that need doing:
 
-* Improve documentation
-* Bring code to standards
+* Enable caching
 * Tests
+* Improve documentation
+* Bring code to standards & refactor
 * Some improvement of default layouts
